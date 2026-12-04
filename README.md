@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Yash Harmalkar! 👋
 
-<!--
-**YASHHARMALKAR/YASHHARMALKAR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Full Stack Developer | Software Development Enthusiast
 
-Here are some ideas to get you started:
+I'm an MCA student passionate about building web applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 MCA Student
+- 💻 Interested in Full Stack Development
+- 🌱 Currently improving my JavaScript, React and Python skills
+- 🛠️ Building practical projects and learning new technologies
+- 🎯 Goal: Become a skilled Software Developer
+
+### 💻 Technical Skills
+
+**Languages:** JavaScript, Python, SQL
+
+**Frontend:** HTML, CSS, React.js, Tailwind CSS
+
+**Backend:** Node.js, Express.js, Django, REST APIs
+
+**Databases:** MySQL, MongoDB, PostgreSQL, Firebase
+
+**Tools:** Git, GitHub, Postman, Docker
+
+### 🚀 Featured Projects
+
+- **FamilyMed** – Family Medical Records and Management System
+- **SmartMeds** – Medicine Recommendation System
+- **E-Learning Portal** – Online Learning Platform
+
+### 📫 Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/yash-harmalkar)
+
+
+---
+
+⭐ *Always learning, building, and improving.*
