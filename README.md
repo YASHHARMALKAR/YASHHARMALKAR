@@ -67,26 +67,28 @@
 
 A MERN stack app to manage family members' medical records, medicines, doctor details, visits, and health reports. Includes JWT authentication and role-based access control for administrators and read-only users.
 
-🔗 [Repository](https://github.com/YASHHARMALKAR/REPO-NAME)
+🔗 [Repository](https://github.com/YASHHARMALKAR/familymed-frontend)
+🔗 [Repository](https://github.com/YASHHARMALKAR/familymed-backend)
 
-### 💊 AI Medicine Recommendation Agent
-*Aug 2025 – Nov 2025* · `Python` `Pandas` `TF-IDF` `KNN`
 
-Analyses user-reported symptoms to suggest relevant medicines, using a structured dataset of uses, compositions, and side effects.
 
-🔗 [Repository](https://github.com/YASHHARMALKAR/REPO-NAME)
 
 ### 🎓 E-Learning Portal (Team Lead)
 *Aug 2024 – Dec 2024* · `React` `Node.js` `Tailwind` `Firebase` `MySQL`
 
 Learning platform with YouTube video lessons, article reading, topic-based tests, and an integrated Google bot for instant Q&A.
 
-🔗 [Repository](https://github.com/YASHHARMALKAR/REPO-NAME)
+🔗 [Repository]([https://github.com/YASHHARMALKAR/REPO-NAME](https://github.com/YASHHARMALKAR/e-learning))
+
+### 💊 AI Medicine Recommendation Agent
+*Aug 2025 – Nov 2025* · `Python` `Pandas` `TF-IDF` `KNN`
+
+Analyses user-reported symptoms to suggest relevant medicines, using a structured dataset of uses, compositions, and side effects.
+
 
 ### 🎮 3D Survival Game (Solo)
 *Jan 2025 – Mar 2025* · `Unity` `C#`
 
-🔗 [Repository](https://github.com/YASHHARMALKAR/REPO-NAME)
 
 ### 🔌 IoT Projects
 - **Smart Traffic System** (Jan 2024 – Apr 2024): prototype for real-time traffic management
